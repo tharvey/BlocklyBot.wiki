@@ -1,5 +1,7 @@
 Welcome to the BlocklyBot wiki!
 
+(This page is still under construction - Images/Videos coming soon!)
+
 BlocklyBot is an afterschool program designed for 5th and 6th grade students. The object of the course is to construct a '[Mobbob](http://www.cevinius.com/mobbob/)' Robot that can be programmed via the 'BlocklyBot' Android application.
 
 The course is setup in the following sessions (one day a week, 1 to 2 hours each):
