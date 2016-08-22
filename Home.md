@@ -25,7 +25,7 @@ An Android phone or tablet is required from the student for controlling the robo
 A bluetooth 2.0 micro-controller solution comprised of a Arduino Nano plus an HC-05 bluetooth 2.0 controller was chosen in order to keep the requirements of the phone/tablet to a minimum spec. A cleaner solution (but adding another $10 in cost) is to use a more integrated micro-controller such as the DFROBOT Bluno Beetle featuring an smaller form-factor Arduino with an integrated Bluetooth 4.0 (Bluetooth Low Energy or BLE) controller which makes for a smaller footprint, less hardware complexity, and less wiring.
 
 Images:
-![Foot & Leg attached with servo](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipOTD7oeG0s9yJVIo-3-z-I2p6NzzWBiEF6NeX_L?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
+![Foot & Leg attached with servo](https://photos.google.com/share/AF1QipNkdOs-gtzi-8j9y9xxaw26DMA1dyBKVBtl5QSmdA5AHlOKHXeULhnVobJayKa23g?key=Yl9KdDV1TFVYcVlJNEFZUTFuX0dBTDdMTDBtZjdn)
 ![Pair of feet+leg ready for hip attachment](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipM8knbHJRmLUQsVb5Nyql-zyvRiC5rLZWOyRX-j?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
 ![hip base + servos + hip top](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipNwett5gCDW1hyCMTZTguJ4CpZG9mP8-aG8rfwx?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
 ![Assembled body](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipPA5h8ezmRl0uy4ssL7VCqWq42V0k-Ctv_wR7dm?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
