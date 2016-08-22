@@ -25,8 +25,8 @@ An Android phone or tablet is required from the student for controlling the robo
 A bluetooth 2.0 micro-controller solution comprised of a Arduino Nano plus an HC-05 bluetooth 2.0 controller was chosen in order to keep the requirements of the phone/tablet to a minimum spec. A cleaner solution (but adding another $10 in cost) is to use a more integrated micro-controller such as the DFROBOT Bluno Beetle featuring an smaller form-factor Arduino with an integrated Bluetooth 4.0 (Bluetooth Low Energy or BLE) controller which makes for a smaller footprint, less hardware complexity, and less wiring.
 
 Images:
-![Foot & Leg attached with servo](https://photos.google.com/share/AF1QipNkdOs-gtzi-8j9y9xxaw26DMA1dyBKVBtl5QSmdA5AHlOKHXeULhnVobJayKa23g?key=Yl9KdDV1TFVYcVlJNEFZUTFuX0dBTDdMTDBtZjdn)
-![Pair of feet+leg ready for hip attachment](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipM8knbHJRmLUQsVb5Nyql-zyvRiC5rLZWOyRX-j?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
-![hip base + servos + hip top](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipNwett5gCDW1hyCMTZTguJ4CpZG9mP8-aG8rfwx?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
-![Assembled body](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipPA5h8ezmRl0uy4ssL7VCqWq42V0k-Ctv_wR7dm?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
-![Fully Assembed](https://photos.google.com/share/AF1QipMXyEhIvsPTEeM2r0QU6Q8E-c9twOWkseFNjI5chKVL86wEoLxw2edw4XWsXYLiYg/photo/AF1QipM_nluEhYWYcuwvJ261i0FphqsCnGxMrJVB4oi4?key=UTVPcUo4dGFDb19HSmV2d0liR3NBaENkeFRtMWR3)
+* Foot & Leg attached with servo:![Foot & Leg attached with servo](https://www.dropbox.com/sc/oy98nq7l302tccb/AACXqq0ETJmE6CfW0g943fUGa?raw=1)
+* Pair of feet+leg ready for hip attachment:![Pair of feet+leg ready for hip attachment](https://www.dropbox.com/sc/3x4y24sutlhk0sq/AACT2zfXsRmgUp6rINvkwkWxa?raw=1)
+* hip base + servos + hip top:![hip base + servos + hip top](https://www.dropbox.com/sc/108drm3lmmb71y1/AAAyZobPeqbiA0wh3t9n8DIsa?raw=1)
+* assembled body:![Assembled body](https://www.dropbox.com/sc/z55p4i0audqocsq/AACBslto89-kdo-jCDJRjXT2a?raw=1)
+* fully assembled and running BlocklyBot app![Fully Assembled and running BlocklyBot](https://www.dropbox.com/sc/dmj9fzgzyszbsfw/AAAattScZhlMD9xLoc6VjSPEa?raw=1)
