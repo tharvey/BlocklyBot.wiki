@@ -41,4 +41,4 @@ Images:
 <img src="https://www.dropbox.com/s/uqjg3lfg39ar5m9/IMG_20160824_195003.jpg?raw=1" alt="Assembled body" width="300">
 
 Videos:
-* [![Video](https://img.youtube.com/vi/N2pZteNwOqU/0.jpg)](https://www.youtube.com/watch?v=N2pZteNwOqU)
+* [![Video](https://img.youtube.com/vi/TsB-n7o-ass/0.jpg)](https://www.youtube.com/watch?v=TsB-n7o-ass)
