@@ -2,8 +2,9 @@
 
 Welcome to the BlocklyBot wiki!
 
-BlocklyBot is an after school program designed for 5th and 6th grade students. The object of the course is to construct a '[Mobbob](http://www.cevinius.com/mobbob/)' Robot that can be programmed via the 'BlocklyBot' Android application.
+BlocklyBot is an after school STEM robotics program designed for 5th and 6th grade students. The object of the course is to construct a '[Mobbob](http://www.cevinius.com/mobbob/)' Robot that can be programmed via the 'BlocklyBot' Android application.
 
+# Syllabus:
 The course is setup in the following sessions (one day a week, 1 hour each):
  1. Introduction to the Mobbob Robot and Administrative details.
  2. Computer Aided Drafting (CAD) project using Tinkercad to design a phone holder/clip for the robot that fits the students phone. Each student will individually design a simple part comprised of 3 geometric shapes to create a 'sleeve' that holds their phone attached to their robot.
@@ -45,3 +46,26 @@ Images:
 
 Videos:
 * [![Video](https://img.youtube.com/vi/TsB-n7o-ass/0.jpg)](https://www.youtube.com/watch?v=TsB-n7o-ass)
+
+Frequently Asked Questions:
+* what specs does a phone/tablet need for BlocklyBot?
+ - Android OS (not a technical issue but I don't have time/resources to write an iOS version of the app to work on iPhones/iPads or to support Windows mobile OS). The app is currently compatible with Android 4.1 (Jellybean) and newer but I will probably be able to make it compatible with even older devices back to Android 3.0 (Honeycomb)
+ - Bluetooth (any version is necessary if using an Arduino+HC05 which is what we are using in our class; if you are following along on your own and using a Bluno Beetle you need Bluetooth 4.0)
+ - Wifi (makes it easier to update the application and load/save workspaces to the cloud)
+ - Speakers - not specifically required but necessary for robot speech, and sound output
+ - Microphone - not specifically required but necessary for robot voice commands, and listening for sound events
+* can you use a Computer instead of a phone/tablet?
+ - Not currently, but an upcoming OS release for Chrome OS should allow Android apps to run on Chrome OS
+* do you have recommendations for a compatible Android device?
+ - There are $40 devices all the way up to $500+. In general the $40 versions are pretty cheap and you want to look at the specs carefully. In general you can get a lot more bang for your buck with a tablet than a phone. I will likely point to a few 'good deals' I see soon. 
+* do you recommend a phone or a tablet?
+ - A tablet provides more visual workspace for coding but may be too large/heavy to physically mount to the robot which means the robot will not have a 'face' and its eyes/ears/mouth/face will be located in the users hands instead of mounted on the robot as a 'head'.
+ - A phone provides eyes/ears/mouth/face mounted physically on the robot as a 'head'. The workspace is small for writing code however I will likely write a browser based application that can be used to write code for the robot that the robot can sync with.
+* can I do this at home on my own?
+ - Absolutely! I'm also happy to answer any questions. My purpose in the course isn't to just 'build' the robot (that actually only takes about 30 minutes) but to teach the students STEM aspects and critical thinking
+* is the robot a 'kit' that just easily goes together?
+ - not at all: There will be holes to widen with a hand-held jewelers drill, maybe some rough edges on some of the 3D printed parts that need to be filed down, some wires to be cut/trimmed/stripped/and soldered, nuts-and-bolts/screws to be assembled, and perhaps some tinkering. We will even use double-stick tape in a few places because I'm all about teaching children that you can do an awful lot with duct-tape and bailing wire! (ok we won't use any bailing wire this time around!)
+ - the BlocklyBot application is about using Blockly (and later Javascript) to program/control a robot, the course is about building a home-made robot and is less about programming.
+* will students work individually or in a group environment?
+ - certain aspects will be individual: each student will make their own robot and design a 3D printable part on a computer session
+ - certain aspects will be in a group: they will work together in groups of 3 or 4 to share tools, help each other out, and to share/trade 3D printed parts from several colors
