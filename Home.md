@@ -25,13 +25,20 @@ An Android phone or tablet is required from the student for controlling the robo
 A bluetooth 2.0 micro-controller solution comprised of a Arduino Nano plus an HC-05 bluetooth 2.0 controller was chosen in order to keep the requirements of the phone/tablet to a minimum spec. A cleaner solution (but adding another $10 in cost) is to use a more integrated micro-controller such as the DFROBOT Bluno Beetle featuring an smaller form-factor Arduino with an integrated Bluetooth 4.0 (Bluetooth Low Energy or BLE) controller which makes for a smaller footprint, less hardware complexity, and less wiring.
 
 Images:
+* Foot & Leg unassembled:<br>
+<img src="https://www.dropbox.com/s/dzhoi7rv1tiopq2/IMG_20160824_180541.jpg?raw=1" alt="Foot & Leg unassembled" width="300">
+* All parts unassembled:<br>
+<img src="https://www.dropbox.com/s/fo2q19hh3bzm3c5/IMG_20160824_194613.jpg?raw=1" alt="All parts unassembled" width="300">
 * Foot & Leg attached with servo:<br>
-<img src="https://www.dropbox.com/sc/oy98nq7l302tccb/AACXqq0ETJmE6CfW0g943fUGa?raw=1" alt="Foot & Leg attached with servo" width="300">
+<img src="https://www.dropbox.com/s/g6nuyobl1kqtoqr/IMG_20160824_180355.jpg?raw=1" alt="Foot & Leg attached with servo" width="300">
 * Pair of feet+leg ready for hip attachment:<br>
 <img src="https://www.dropbox.com/sc/3x4y24sutlhk0sq/AACT2zfXsRmgUp6rINvkwkWxa?raw=1" alt="Pair of feet+leg ready for hip attachment"width="300">
 * hip base + servos + hip top:<br>
-<img src="https://www.dropbox.com/sc/108drm3lmmb71y1/AAAyZobPeqbiA0wh3t9n8DIsa?raw=1" alt="hip base + servos + hip top" width="300">
+<img src="https://www.dropbox.com/s/hxhvstbe60wqhqk/IMG_20160824_180316.jpg?raw=1" alt="hip base + servos + hip top" width="300">
 * assembled body:<br>
-<img src="https://www.dropbox.com/sc/z55p4i0audqocsq/AACBslto89-kdo-jCDJRjXT2a?raw=1" alt="Assembled body" width="300">
+<img src="https://www.dropbox.com/s/wyo3o9cp3qe78dr/IMG_20160824_180200.jpg?raw=1" alt="Assembled body" width="300">
 * fully assembled and running BlocklyBot app:<br>
-<img src="https://www.dropbox.com/sc/dmj9fzgzyszbsfw/AAAattScZhlMD9xLoc6VjSPEa?raw=1" alt="Assembled body" width="300">
+<img src="https://www.dropbox.com/s/uqjg3lfg39ar5m9/IMG_20160824_195003.jpg?raw=1" alt="Assembled body" width="300">
+
+Videos:
+* [![Video](https://img.youtube.com/vi/N2pZteNwOqU/0.jpg)](https://www.youtube.com/watch?v=N2pZteNwOqU)
