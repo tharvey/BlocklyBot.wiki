@@ -69,3 +69,8 @@ Frequently Asked Questions:
 * will students work individually or in a group environment?
  - certain aspects will be individual: each student will make their own robot and design a 3D printable part on a computer session
  - certain aspects will be in a group: they will work together in groups of 3 or 4 to share tools, help each other out, and to share/trade 3D printed parts from several colors
+
+
+For more information contact:
+Tim Harvey
+harvey.tim@gmail.com
